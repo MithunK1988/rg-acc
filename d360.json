@@ -135,6 +135,18 @@
           ]
         }
       ]
+    },
+    {
+      "paths": [
+        { "langs": ["en"], "path": "v31-pr-cat/README.md" }
+      ],
+      "children": [
+        {
+          "paths": [
+            { "langs": ["en"], "path": "v31-pr-cat/v31-pr-art.md" }
+          ]
+        }
+      ]
     }
   ]
 }
